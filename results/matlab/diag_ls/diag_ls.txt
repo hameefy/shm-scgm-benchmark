@@ -1,0 +1,111 @@
+diag_ls_failure  2026-11-27T23:33:54  MATLAB 2026b  threads=1  solver SHM-FR-W  toy=0
+
+=== lv06|LV06-05: status line_search_failure after 1357 iterations, mu 0.000122, f~ -43.9999848909178
+    benchmark run: line-search failure at k = 1357, mu = 0.000122, f~ = -43.99998
+    [search] k = 1357, mu = 0.000122, f~ = -44, rounding unit 7.11e-15, g'd = -3.51e-07, |g| = 0.000592, |d| = 0.000847, first trial 4.71e-07
+    [search] replay: 150 trials, success = 0, last trial 1.43697e-08; |rhs of (W1)| at the first and last trial: 1.65e-17, 5.04e-19
+    [trial 1] a = 4.70998e-07, computed difference 123 rounding units, (W1) 0, slope ratio NaN
+    [trial 2] a = 2.35499e-07, computed difference 26 rounding units, (W1) 0, slope ratio NaN
+    [trial 3] a = 1.17749e-07, computed difference 4 rounding units, (W1) 0, slope ratio NaN
+    [trial 4] a = 5.88747e-08, computed difference 1 rounding units, (W1) 0, slope ratio NaN
+    [trial 5] a = 2.94373e-08, computed difference 1 rounding units, (W1) 0, slope ratio NaN
+    [trial 6] a = 1.47187e-08, computed difference 1 rounding units, (W1) 0, slope ratio NaN
+    [trial 7] a = 7.35934e-09, computed difference 0 rounding units, (W1) 1, slope ratio 0.8046
+    [trial 8] a = 1.1039e-08, computed difference 0 rounding units, (W1) 1, slope ratio 0.7069
+    [grid] 860 step sizes in [7.36e-10, 4.71e-06]; quadrature error bound (largest cumulative) 2.8e-18
+    [grid] computed differences: 289 distinct values, from -2 to 14323 rounding units
+    [grid] exact difference: minimum -6.61e-15 (-0.93 rounding units) at a = 3.76e-08
+    [grid] (W1) and (W2) hold exactly at 74 points, in [3.4e-08, 7.49e-08]; with the computed difference at 22
+    [last trial] exact difference -4.08e-15 (-0.574 rounding units), rhs -5.04e-19: (W1) exact 1, computed 0
+
+=== lv06|LV06-10: status line_search_failure after 8419 iterations, mu 0.000488, f~ 115.706525643182
+    benchmark run: line-search failure at k = 8419, mu = 0.000488, f~ = 115.7065
+    [search] k = 8419, mu = 0.000488, f~ = 115.707, rounding unit 1.42e-14, g'd = -4.75e-06, |g| = 0.00218, |d| = 0.00293, first trial 1.16e-07
+    [search] replay: 150 trials, success = 0, last trial 8.66445e-09; |rhs of (W1)| at the first and last trial: 5.5e-17, 4.12e-18
+    [trial 1] a = 1.1579e-07, computed difference 28 rounding units, (W1) 0, slope ratio NaN
+    [trial 2] a = 5.78948e-08, computed difference 2 rounding units, (W1) 0, slope ratio NaN
+    [trial 3] a = 2.89474e-08, computed difference 1 rounding units, (W1) 0, slope ratio NaN
+    [trial 4] a = 1.44737e-08, computed difference 2 rounding units, (W1) 0, slope ratio NaN
+    [trial 5] a = 7.23685e-09, computed difference 0 rounding units, (W1) 1, slope ratio 0.7938
+    [trial 6] a = 1.08553e-08, computed difference 2 rounding units, (W1) 0, slope ratio NaN
+    [trial 7] a = 9.04607e-09, computed difference 2 rounding units, (W1) 0, slope ratio NaN
+    [trial 8] a = 8.14146e-09, computed difference -1 rounding units, (W1) 1, slope ratio 0.768
+    [grid] 858 step sizes in [7.24e-10, 1.16e-06]; quadrature error bound (largest cumulative) 1.23e-17
+    [grid] computed differences: 263 distinct values, from -6 to 6003 rounding units
+    [grid] exact difference: minimum -8.34e-14 (-5.87 rounding units) at a = 3.51e-08
+    [grid] (W1) and (W2) hold exactly at 88 points, in [3.17e-08, 7.02e-08]; with the computed difference at 45
+    [last trial] exact difference -3.61e-14 (-2.54 rounding units), rhs -4.12e-18: (W1) exact 1, computed 0
+
+=== lv06|LV06-22: status line_search_failure after 257 iterations, mu 0.00195, f~ 54.6038542733328
+    benchmark run: line-search failure at k = 257, mu = 0.00195, f~ = 54.60385
+    [search] k = 257, mu = 0.00195, f~ = 54.6039, rounding unit 7.11e-15, g'd = -4.55e-06, |g| = 0.00213, |d| = 0.00217, first trial 2.39e-07
+    [search] replay: 150 trials, success = 0, last trial 3.72873e-08; |rhs of (W1)| at the first and last trial: 1.09e-16, 1.7e-17
+    [trial 1] a = 2.38825e-07, computed difference 274 rounding units, (W1) 0, slope ratio NaN
+    [trial 2] a = 1.19413e-07, computed difference 28 rounding units, (W1) 0, slope ratio NaN
+    [trial 3] a = 5.97063e-08, computed difference 8 rounding units, (W1) 0, slope ratio NaN
+    [trial 4] a = 2.98532e-08, computed difference -2 rounding units, (W1) 1, slope ratio 0.3083
+    [trial 5] a = 4.47797e-08, computed difference 7 rounding units, (W1) 0, slope ratio NaN
+    [trial 6] a = 3.73164e-08, computed difference 3 rounding units, (W1) 0, slope ratio NaN
+    [trial 7] a = 3.35848e-08, computed difference -4 rounding units, (W1) 1, slope ratio 0.2219
+    [trial 8] a = 3.54506e-08, computed difference 0 rounding units, (W1) 1, slope ratio 0.1786
+    [grid] 857 step sizes in [2.99e-09, 2.39e-06]; quadrature error bound (largest cumulative) 3.4e-18
+    [grid] computed differences: 392 distinct values, from -9 to 40767 rounding units
+    [grid] exact difference: minimum -9.82e-14 (-13.8 rounding units) at a = 4.33e-08
+    [grid] (W1) and (W2) hold exactly at 97 points, in [3.91e-08, 8.59e-08]; with the computed difference at 14
+    [last trial] exact difference -9.63e-14 (-13.6 rounding units), rhs -1.7e-17: (W1) exact 1, computed 0
+
+=== lv06|LV06-23: status line_search_failure after 1421 iterations, mu 0.000488, f~ 261.082640871156
+    benchmark run: line-search failure at k = 1421, mu = 0.000488, f~ = 261.0826
+    [search] k = 1421, mu = 0.000488, f~ = 261.083, rounding unit 5.68e-14, g'd = -2.94e-06, |g| = 0.00172, |d| = 0.00229, first trial 9.06e-09
+    [search] replay: 150 trials, success = 0, last trial 5.79253e-12; |rhs of (W1)| at the first and last trial: 2.67e-18, 1.71e-21
+    [trial 1] a = 9.05854e-09, computed difference 1 rounding units, (W1) 0, slope ratio NaN
+    [trial 2] a = 4.52927e-09, computed difference 1 rounding units, (W1) 0, slope ratio NaN
+    [trial 3] a = 2.26463e-09, computed difference 1 rounding units, (W1) 0, slope ratio NaN
+    [trial 4] a = 1.13232e-09, computed difference 1 rounding units, (W1) 0, slope ratio NaN
+    [trial 5] a = 5.66159e-10, computed difference 1 rounding units, (W1) 0, slope ratio NaN
+    [trial 6] a = 2.83079e-10, computed difference 1 rounding units, (W1) 0, slope ratio NaN
+    [trial 7] a = 1.4154e-10, computed difference 1 rounding units, (W1) 0, slope ratio NaN
+    [trial 8] a = 7.07698e-11, computed difference 1 rounding units, (W1) 0, slope ratio NaN
+    [grid] 866 step sizes in [4.42e-13, 9.06e-08]; quadrature error bound (largest cumulative) 3.5e-19
+    [grid] computed differences: 16 distinct values, from 0 to 15 rounding units
+    [grid] exact difference: minimum -1.69e-14 (-0.297 rounding units) at a = 1.15e-08
+    [grid] (W1) and (W2) hold exactly at 52 points, in [1.05e-08, 2.29e-08]; with the computed difference at 0
+    [last trial] exact difference -1.7e-17 (-0.0003 rounding units), rhs -1.71e-21: (W1) exact 1, computed 0
+
+=== lv19|LV19-16: status line_search_failure after 4617 iterations, mu 6.1e-05, f~ -0.841398060962709
+    benchmark run: line-search failure at k = 4617, mu = 6.1e-05, f~ = -0.8413981
+    [search] k = 4617, mu = 6.1e-05, f~ = -0.841398, rounding unit 1.11e-16, g'd = -2.44e-08, |g| = 0.000156, |d| = 0.000216, first trial 3.1e-07
+    [search] replay: 150 trials, success = 0, last trial 6.73016e-09; |rhs of (W1)| at the first and last trial: 7.56e-19, 1.64e-20
+    [trial 1] a = 3.09827e-07, computed difference 400 rounding units, (W1) 0, slope ratio NaN
+    [trial 2] a = 1.54913e-07, computed difference 85 rounding units, (W1) 0, slope ratio NaN
+    [trial 3] a = 7.74567e-08, computed difference 16 rounding units, (W1) 0, slope ratio NaN
+    [trial 4] a = 3.87283e-08, computed difference 2 rounding units, (W1) 0, slope ratio NaN
+    [trial 5] a = 1.93642e-08, computed difference 2 rounding units, (W1) 0, slope ratio NaN
+    [trial 6] a = 9.68209e-09, computed difference 2 rounding units, (W1) 0, slope ratio NaN
+    [trial 7] a = 4.84104e-09, computed difference 0 rounding units, (W1) 1, slope ratio 0.785
+    [trial 8] a = 7.26157e-09, computed difference 1 rounding units, (W1) 0, slope ratio NaN
+    [grid] 860 step sizes in [4.84e-10, 3.1e-06]; quadrature error bound (largest cumulative) 4.25e-19
+    [grid] computed differences: 335 distinct values, from -7 to 46213 rounding units
+    [grid] exact difference: minimum -2.75e-16 (-2.47 rounding units) at a = 2.24e-08
+    [grid] (W1) and (W2) hold exactly at 74 points, in [2.03e-08, 4.47e-08]; with the computed difference at 37
+    [last trial] exact difference -1.4e-16 (-1.26 rounding units), rhs -1.64e-20: (W1) exact 1, computed 0
+
+=== lv19|LV19-17: status line_search_failure after 8938 iterations, mu 0.000122, f~ 9.78578050672382
+    benchmark run: line-search failure at k = 8630, mu = 0.000122, f~ = 9.785781
+    [search] k = 8938, mu = 0.000122, f~ = 9.78578, rounding unit 1.78e-15, g'd = -1.66e-07, |g| = 0.000408, |d| = 0.000436, first trial 1.73e-07
+    [search] replay: 150 trials, success = 0, last trial 2.17299e-09; |rhs of (W1)| at the first and last trial: 2.87e-18, 3.61e-20
+    [trial 1] a = 1.72502e-07, computed difference 45 rounding units, (W1) 0, slope ratio NaN
+    [trial 2] a = 8.62512e-08, computed difference 7 rounding units, (W1) 0, slope ratio NaN
+    [trial 3] a = 4.31256e-08, computed difference 1 rounding units, (W1) 0, slope ratio NaN
+    [trial 4] a = 2.15628e-08, computed difference 1 rounding units, (W1) 0, slope ratio NaN
+    [trial 5] a = 1.07814e-08, computed difference 1 rounding units, (W1) 0, slope ratio NaN
+    [trial 6] a = 5.3907e-09, computed difference 1 rounding units, (W1) 0, slope ratio NaN
+    [trial 7] a = 2.69535e-09, computed difference 1 rounding units, (W1) 0, slope ratio NaN
+    [trial 8] a = 1.34767e-09, computed difference 0 rounding units, (W1) 1, slope ratio 0.9419
+    [grid] 861 step sizes in [1.35e-10, 1.73e-06]; quadrature error bound (largest cumulative) 1.61e-19
+    [grid] computed differences: 232 distinct values, from -2 to 5843 rounding units
+    [grid] exact difference: minimum -1.93e-15 (-1.08 rounding units) at a = 2.31e-08
+    [grid] (W1) and (W2) hold exactly at 70 points, in [2.1e-08, 4.63e-08]; with the computed difference at 11
+    [last trial] exact difference -3.44e-16 (-0.194 rounding units), rhs -3.61e-20: (W1) exact 1, computed 0
+
+written: ..\results\matlab\diag_ls\diag_ls.txt

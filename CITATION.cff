@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below. The reference of the accompanying paper will be added on publication."
+title: "SHM-SCGM benchmark"
+type: software
+authors:
+  - family-names: "Mohammad"
+    given-names: "Hassan"
+    orcid: "https://orcid.org/0000-0003-1145-1651"
+license: MIT
+repository-code: "https://github.com/hameefy/shm-scgm-benchmark"
+version: "1.0.0"
+doi: "10.5281/zenodo.24674573"
+abstract: "MATLAB benchmark and Python reference implementation for SHM-SCGM, a smoothing spectral restart conjugate gradient method for nonsmooth nonconvex minimisation, with the results reported in the paper."
+keywords:
+  - smoothing methods
+  - nonsmooth nonconvex optimisation
+  - conjugate gradient method
+  - benchmark

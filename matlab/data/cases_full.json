@@ -1,0 +1,2735 @@
+[
+ {
+  "case_id": "lv06|LV06-01",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 1
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-02",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 2
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-03",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 3
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-04",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 4
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-05",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 5
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-07",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 7
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-08",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 8
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-09",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 9
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-10",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 10
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-11",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 11
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-12",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 12
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-13",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 13
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-14",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 14
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-15",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 15
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-16",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 16
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-17",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 17
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-18",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 18
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-19",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 19
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-20",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 20
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-21",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 21
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-22",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 22
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-23",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 23
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-24",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 24
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-25",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 25
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-01",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 1
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-02",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 2
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-03",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 3
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-04",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 4
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-05",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 5
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-06",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 6
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-07",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 7
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-08",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 8
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-09",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 9
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-11",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 11
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-12",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 12
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-15",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 15
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-16",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 16
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-17",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 17
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-18",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 18
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-19",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 19
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-20",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 20
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-22",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 22
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-23",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 23
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-24",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 24
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-25",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 25
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "cz|CZ-cameraman-128-phi1-D0-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D0",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "157f638cc3961151.mat"
+ },
+ {
+  "case_id": "cz|CZ-cameraman-128-phi2-D0-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi2",
+   "D": "D0",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "70a2d68847ac5cc6.mat"
+ },
+ {
+  "case_id": "cz|CZ-cameraman-128-phi3-D0-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi3",
+   "D": "D0",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "f0ae61b958c88d90.mat"
+ },
+ {
+  "case_id": "cz|CZ-cameraman-128-phi1-D1-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "028fdc31275cb205.mat"
+ },
+ {
+  "case_id": "cz|CZ-cameraman-128-phi2-D1-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi2",
+   "D": "D1",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "8fa8846f57402d5b.mat"
+ },
+ {
+  "case_id": "cz|CZ-cameraman-128-phi3-D1-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi3",
+   "D": "D1",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "9ee66ad12df52af2.mat"
+ },
+ {
+  "case_id": "cz|CZ-cameraman-128-phi1-D2-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D2",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "100e3a73b4a6ac31.mat"
+ },
+ {
+  "case_id": "cz|CZ-cameraman-128-phi2-D2-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi2",
+   "D": "D2",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "bc684f270aa1c538.mat"
+ },
+ {
+  "case_id": "cz|CZ-cameraman-128-phi3-D2-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi3",
+   "D": "D2",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "9a85e95e74e78b7b.mat"
+ },
+ {
+  "case_id": "cz|CZ-boat-128-phi1-D0-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "boat",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D0",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "4e56712fdf01e979.mat"
+ },
+ {
+  "case_id": "cz|CZ-boat-128-phi2-D0-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "boat",
+   "side": 128,
+   "phi": "phi2",
+   "D": "D0",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "d8cf4170f05b87e6.mat"
+ },
+ {
+  "case_id": "cz|CZ-boat-128-phi3-D0-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "boat",
+   "side": 128,
+   "phi": "phi3",
+   "D": "D0",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "633c2f9c56c86175.mat"
+ },
+ {
+  "case_id": "cz|CZ-boat-128-phi1-D1-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "boat",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "a84e0826f53d8937.mat"
+ },
+ {
+  "case_id": "cz|CZ-boat-128-phi2-D1-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "boat",
+   "side": 128,
+   "phi": "phi2",
+   "D": "D1",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "998495f316661f29.mat"
+ },
+ {
+  "case_id": "cz|CZ-boat-128-phi3-D1-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "boat",
+   "side": 128,
+   "phi": "phi3",
+   "D": "D1",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "0446cbedf1c12f9e.mat"
+ },
+ {
+  "case_id": "cz|CZ-boat-128-phi1-D2-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "boat",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D2",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "45589e344ecf095e.mat"
+ },
+ {
+  "case_id": "cz|CZ-boat-128-phi2-D2-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "boat",
+   "side": 128,
+   "phi": "phi2",
+   "D": "D2",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "2d7e8d232eb6d3d8.mat"
+ },
+ {
+  "case_id": "cz|CZ-boat-128-phi3-D2-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "boat",
+   "side": 128,
+   "phi": "phi3",
+   "D": "D2",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "7ab06e5610ccc4fe.mat"
+ },
+ {
+  "case_id": "cz|CZ-phantom-128-phi1-D0-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "phantom",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D0",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "088dbfbaba324529.mat"
+ },
+ {
+  "case_id": "cz|CZ-phantom-128-phi2-D0-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "phantom",
+   "side": 128,
+   "phi": "phi2",
+   "D": "D0",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "4dda7f49c6121e25.mat"
+ },
+ {
+  "case_id": "cz|CZ-phantom-128-phi3-D0-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "phantom",
+   "side": 128,
+   "phi": "phi3",
+   "D": "D0",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "d7d4c82a0c4d933f.mat"
+ },
+ {
+  "case_id": "cz|CZ-phantom-128-phi1-D1-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "phantom",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "98bae109de4e95ed.mat"
+ },
+ {
+  "case_id": "cz|CZ-phantom-128-phi2-D1-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "phantom",
+   "side": 128,
+   "phi": "phi2",
+   "D": "D1",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "c7b385d18300f0f4.mat"
+ },
+ {
+  "case_id": "cz|CZ-phantom-128-phi3-D1-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "phantom",
+   "side": 128,
+   "phi": "phi3",
+   "D": "D1",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "e50cf5e609ed3db8.mat"
+ },
+ {
+  "case_id": "cz|CZ-phantom-128-phi1-D2-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "phantom",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D2",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "8be186ccf2d46b99.mat"
+ },
+ {
+  "case_id": "cz|CZ-phantom-128-phi2-D2-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "phantom",
+   "side": 128,
+   "phi": "phi2",
+   "D": "D2",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "d7363dd29652b466.mat"
+ },
+ {
+  "case_id": "cz|CZ-phantom-128-phi3-D2-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "phantom",
+   "side": 128,
+   "phi": "phi3",
+   "D": "D2",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "551522bf2fece81a.mat"
+ },
+ {
+  "case_id": "cz|CZ12-cameraman-128-b0.001-a1-snr45-flat0.0001",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 45,
+   "seed": 1,
+   "start": "flat0.0001"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "bee3117f4a372988.mat"
+ },
+ {
+  "case_id": "cz|CZ12-cameraman-128-b0.001-a1-snr45-flat0.001",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 45,
+   "seed": 1,
+   "start": "flat0.001"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "f2dfa791fc1e3700.mat"
+ },
+ {
+  "case_id": "cz|CZ12-cameraman-128-b0.001-a1-snr45-flat0.01",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 45,
+   "seed": 1,
+   "start": "flat0.01"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "1632736c5ed45e08.mat"
+ },
+ {
+  "case_id": "cz|CZ12-cameraman-128-b0.001-a1-snr45-flat0.1",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 45,
+   "seed": 1,
+   "start": "flat0.1"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "9420a1aafc127b85.mat"
+ },
+ {
+  "case_id": "cz|CZ12-cameraman-128-b0.001-a1-snr45-flat0.2",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 45,
+   "seed": 1,
+   "start": "flat0.2"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "7b03f98871f009ed.mat"
+ },
+ {
+  "case_id": "cz|CZ12-cameraman-128-b0.001-a1-snr45-flat0.4",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 45,
+   "seed": 1,
+   "start": "flat0.4"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "65386302e2cfa10f.mat"
+ },
+ {
+  "case_id": "cz|CZ12-cameraman-128-b0.001-a1-snr45-flat0.6",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 45,
+   "seed": 1,
+   "start": "flat0.6"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "487f03cccafb927d.mat"
+ },
+ {
+  "case_id": "cz|CZ12-cameraman-128-b0.001-a1-snr45-flat0.8",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 45,
+   "seed": 1,
+   "start": "flat0.8"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "fea11a2982a4a774.mat"
+ },
+ {
+  "case_id": "cz|CZ12-cameraman-128-b0.001-a1-snr45-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 45,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "4090b4b770bb37d5.mat"
+ },
+ {
+  "case_id": "cz|CZ12-cameraman-128-b0.001-a1-snr45-random",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 45,
+   "seed": 1,
+   "start": "random"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "68c571ed8127acb1.mat"
+ },
+ {
+  "case_id": "cz|CZ12-cameraman-128-b0.02-a0.5-snr60-flat0.0001",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.02,
+   "alpha": 0.5,
+   "snr": 60,
+   "seed": 1,
+   "start": "flat0.0001"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "87b7e5a0dd69f494.mat"
+ },
+ {
+  "case_id": "cz|CZ12-cameraman-128-b0.02-a0.5-snr60-flat0.001",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.02,
+   "alpha": 0.5,
+   "snr": 60,
+   "seed": 1,
+   "start": "flat0.001"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "a23e5fa2dd33422f.mat"
+ },
+ {
+  "case_id": "cz|CZ12-cameraman-128-b0.02-a0.5-snr60-flat0.01",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.02,
+   "alpha": 0.5,
+   "snr": 60,
+   "seed": 1,
+   "start": "flat0.01"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "d575b7465255ca8e.mat"
+ },
+ {
+  "case_id": "cz|CZ12-cameraman-128-b0.02-a0.5-snr60-flat0.1",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.02,
+   "alpha": 0.5,
+   "snr": 60,
+   "seed": 1,
+   "start": "flat0.1"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "7427260845256bc5.mat"
+ },
+ {
+  "case_id": "cz|CZ12-cameraman-128-b0.02-a0.5-snr60-flat0.2",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.02,
+   "alpha": 0.5,
+   "snr": 60,
+   "seed": 1,
+   "start": "flat0.2"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "fbf3b9be9c1ac2a5.mat"
+ },
+ {
+  "case_id": "cz|CZ12-cameraman-128-b0.02-a0.5-snr60-flat0.4",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.02,
+   "alpha": 0.5,
+   "snr": 60,
+   "seed": 1,
+   "start": "flat0.4"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "11bba5b88f2033a0.mat"
+ },
+ {
+  "case_id": "cz|CZ12-cameraman-128-b0.02-a0.5-snr60-flat0.6",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.02,
+   "alpha": 0.5,
+   "snr": 60,
+   "seed": 1,
+   "start": "flat0.6"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "2e7c939191d6ccc0.mat"
+ },
+ {
+  "case_id": "cz|CZ12-cameraman-128-b0.02-a0.5-snr60-flat0.8",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.02,
+   "alpha": 0.5,
+   "snr": 60,
+   "seed": 1,
+   "start": "flat0.8"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "be5faf69ab7d8bcc.mat"
+ },
+ {
+  "case_id": "cz|CZ12-cameraman-128-b0.02-a0.5-snr60-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.02,
+   "alpha": 0.5,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "8703b004ced8ce7b.mat"
+ },
+ {
+  "case_id": "cz|CZ12-cameraman-128-b0.02-a0.5-snr60-random",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "cameraman",
+   "side": 128,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.02,
+   "alpha": 0.5,
+   "snr": 60,
+   "seed": 1,
+   "start": "random"
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "781c1d7cbf775ecc.mat"
+ },
+ {
+  "case_id": "sp|SP-cameraman-256-d0.5-abs-l1-s1",
+  "family": "sp",
+  "spec": {
+   "kind": "sp",
+   "image": "cameraman",
+   "side": 256,
+   "density": 0.5,
+   "lam": 1.0,
+   "phi": "abs",
+   "seed": 1
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "1ed5f9b5da391d97.mat"
+ },
+ {
+  "case_id": "sp|SP-cameraman-256-d0.5-phi2-l1-s1",
+  "family": "sp",
+  "spec": {
+   "kind": "sp",
+   "image": "cameraman",
+   "side": 256,
+   "density": 0.5,
+   "lam": 1.0,
+   "phi": "phi2",
+   "seed": 1
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "f7b2d57bfb0336a3.mat"
+ },
+ {
+  "case_id": "sp|SP-cameraman-256-d0.9-abs-l1-s1",
+  "family": "sp",
+  "spec": {
+   "kind": "sp",
+   "image": "cameraman",
+   "side": 256,
+   "density": 0.9,
+   "lam": 1.0,
+   "phi": "abs",
+   "seed": 1
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "d3e119d5f361fb05.mat"
+ },
+ {
+  "case_id": "sp|SP-cameraman-256-d0.9-phi2-l1-s1",
+  "family": "sp",
+  "spec": {
+   "kind": "sp",
+   "image": "cameraman",
+   "side": 256,
+   "density": 0.9,
+   "lam": 1.0,
+   "phi": "phi2",
+   "seed": 1
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "782f34deaf70062a.mat"
+ },
+ {
+  "case_id": "sp|SP-hill-256-d0.5-abs-l1-s1",
+  "family": "sp",
+  "spec": {
+   "kind": "sp",
+   "image": "hill",
+   "side": 256,
+   "density": 0.5,
+   "lam": 1.0,
+   "phi": "abs",
+   "seed": 1
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "224682d76c8c511a.mat"
+ },
+ {
+  "case_id": "sp|SP-hill-256-d0.5-phi2-l1-s1",
+  "family": "sp",
+  "spec": {
+   "kind": "sp",
+   "image": "hill",
+   "side": 256,
+   "density": 0.5,
+   "lam": 1.0,
+   "phi": "phi2",
+   "seed": 1
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "7ab2e2c821f1f4be.mat"
+ },
+ {
+  "case_id": "sp|SP-hill-256-d0.9-abs-l1-s1",
+  "family": "sp",
+  "spec": {
+   "kind": "sp",
+   "image": "hill",
+   "side": 256,
+   "density": 0.9,
+   "lam": 1.0,
+   "phi": "abs",
+   "seed": 1
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "a95566057ae246eb.mat"
+ },
+ {
+  "case_id": "sp|SP-hill-256-d0.9-phi2-l1-s1",
+  "family": "sp",
+  "spec": {
+   "kind": "sp",
+   "image": "hill",
+   "side": 256,
+   "density": 0.9,
+   "lam": 1.0,
+   "phi": "phi2",
+   "seed": 1
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "8888fcc38a43bc41.mat"
+ },
+ {
+  "case_id": "sp|SP-man-256-d0.5-abs-l1-s1",
+  "family": "sp",
+  "spec": {
+   "kind": "sp",
+   "image": "man",
+   "side": 256,
+   "density": 0.5,
+   "lam": 1.0,
+   "phi": "abs",
+   "seed": 1
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "637899dd5d9da137.mat"
+ },
+ {
+  "case_id": "sp|SP-man-256-d0.5-phi2-l1-s1",
+  "family": "sp",
+  "spec": {
+   "kind": "sp",
+   "image": "man",
+   "side": 256,
+   "density": 0.5,
+   "lam": 1.0,
+   "phi": "phi2",
+   "seed": 1
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "ffe9b6415efec0d4.mat"
+ },
+ {
+  "case_id": "sp|SP-man-256-d0.9-abs-l1-s1",
+  "family": "sp",
+  "spec": {
+   "kind": "sp",
+   "image": "man",
+   "side": 256,
+   "density": 0.9,
+   "lam": 1.0,
+   "phi": "abs",
+   "seed": 1
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "10c8ccb635ade5b0.mat"
+ },
+ {
+  "case_id": "sp|SP-man-256-d0.9-phi2-l1-s1",
+  "family": "sp",
+  "spec": {
+   "kind": "sp",
+   "image": "man",
+   "side": 256,
+   "density": 0.9,
+   "lam": 1.0,
+   "phi": "phi2",
+   "seed": 1
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "7572b3776542615a.mat"
+ },
+ {
+  "case_id": "sp|SP-boat-256-d0.5-abs-l1-s1",
+  "family": "sp",
+  "spec": {
+   "kind": "sp",
+   "image": "boat",
+   "side": 256,
+   "density": 0.5,
+   "lam": 1.0,
+   "phi": "abs",
+   "seed": 1
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "a3e25c3d43f28cc4.mat"
+ },
+ {
+  "case_id": "sp|SP-boat-256-d0.5-phi2-l1-s1",
+  "family": "sp",
+  "spec": {
+   "kind": "sp",
+   "image": "boat",
+   "side": 256,
+   "density": 0.5,
+   "lam": 1.0,
+   "phi": "phi2",
+   "seed": 1
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "70f31bed42a6c7c2.mat"
+ },
+ {
+  "case_id": "sp|SP-boat-256-d0.9-abs-l1-s1",
+  "family": "sp",
+  "spec": {
+   "kind": "sp",
+   "image": "boat",
+   "side": 256,
+   "density": 0.9,
+   "lam": 1.0,
+   "phi": "abs",
+   "seed": 1
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "3e445103016cad59.mat"
+ },
+ {
+  "case_id": "sp|SP-boat-256-d0.9-phi2-l1-s1",
+  "family": "sp",
+  "spec": {
+   "kind": "sp",
+   "image": "boat",
+   "side": 256,
+   "density": 0.9,
+   "lam": 1.0,
+   "phi": "phi2",
+   "seed": 1
+  },
+  "solvers": [
+   "SHM-FR-W",
+   "SHM-FR-A",
+   "SD-W",
+   "SD-A",
+   "CZ-SCG-W",
+   "CZ-SCG-A",
+   "ESA-WC",
+   "SHM-HS-W",
+   "SHM-FR-As",
+   "SD-As",
+   "CZ-SCG-A-sdfb",
+   "CZ-SCG-A-same",
+   "CZ-SCG-W-m",
+   "CZ-SCG-A-m",
+   "ESA-WC-m",
+   "SHM-FR-W-g2",
+   "SHM-FR-W-g100",
+   "BW-VS"
+  ],
+  "instance": "3a01c846baa971ad.mat"
+ }
+]

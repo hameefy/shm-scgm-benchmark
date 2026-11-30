@@ -1,0 +1,85 @@
+[
+ {
+  "case_id": "lv06|LV06-03",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 3
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-05",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 5
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv06|LV06-11",
+  "family": "lv06",
+  "spec": {
+   "kind": "lv06",
+   "nx": 11
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-02",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 2
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "lv19|LV19-09",
+  "family": "lv19",
+  "spec": {
+   "kind": "lv19",
+   "nx": 9
+  },
+  "solvers": null,
+  "instance": ""
+ },
+ {
+  "case_id": "cz|CZ-phantom-24-phi1-D1-b0.001-a1-snr60-s1-observed",
+  "family": "cz",
+  "spec": {
+   "kind": "cz",
+   "image": "phantom",
+   "side": 24,
+   "phi": "phi1",
+   "D": "D1",
+   "beta": 0.001,
+   "alpha": 1.0,
+   "snr": 60,
+   "seed": 1,
+   "start": "observed"
+  },
+  "solvers": null,
+  "instance": "38764fdb4c00f407.mat"
+ },
+ {
+  "case_id": "sp|SP-phantom-24-d0.5-abs-l1-s1",
+  "family": "sp",
+  "spec": {
+   "kind": "sp",
+   "image": "phantom",
+   "side": 24,
+   "density": 0.5,
+   "lam": 1.0,
+   "phi": "abs",
+   "seed": 1
+  },
+  "solvers": null,
+  "instance": "56eed3c966bf3905.mat"
+ }
+]

@@ -1,0 +1,5 @@
+expected pairs: 2208
+present pairs: 2208
+missing: 0
+duplicated: 0
+not in preset (dropped from the analysis): 0

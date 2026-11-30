@@ -1,0 +1,31 @@
+# Generated or third-party data (see README: how to obtain or regenerate)
+matlab/tests/fixtures/
+matlab/data/instances/
+code/shmbench/problems/lv_gen06.py
+code/shmbench/problems/lv_gen19.py
+matlab/problems/lvgen/
+*.for
+code/data/images/*
+!code/data/images/README.md
+
+# Run output written by the commands in the README (the published results are in results/)
+runs/
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# MATLAB
+*.asv
+*.autosave
+*.mex*
+slprj/
+
+# Logs and editor files
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

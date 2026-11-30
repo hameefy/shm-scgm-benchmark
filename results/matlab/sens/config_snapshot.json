@@ -1,0 +1,687 @@
+{
+  "preset": "sens",
+  "protocol": {
+    "eps_mu": 0.0001,
+    "eps_g": 0.0001,
+    "maxit": 20000,
+    "max_nf": 50000,
+    "max_ng": 50000,
+    "gap_tol": 0.0001,
+    "gap_families": [
+      "lv06",
+      "lv19"
+    ],
+    "fref_solvers": [
+      "SHM-FR-W",
+      "SHM-HS-W",
+      "SHM-DY-W",
+      "SHM-PRP-W",
+      "SHM-FR-A",
+      "SHM-HS-A",
+      "SHM-DY-A",
+      "SHM-PRP-A",
+      "SHM-FR-W-noalign",
+      "SHM-FR-W-sdrestart",
+      "SD-W",
+      "SD-A",
+      "CZ-SCG-W",
+      "CZ-SCG-A",
+      "ESA-WC"
+    ],
+    "fref_dir": "..\\final4",
+    "timing_repeats": 5,
+    "timing_short": 1,
+    "timing": "median of timing_repeats calls for runs shorter than timing_short s, else one call; no warm-up (pure NumPy)"
+  },
+  "solvers": [
+    {
+      "name": "SHM-FR-W_g0.5_e0.25_m0.1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 0.1,
+        "eta": 0.25,
+        "gamma": 0.5,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (0.5, 0.25, 0.1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g0.5_e0.25_m1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 1,
+        "eta": 0.25,
+        "gamma": 0.5,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (0.5, 0.25, 1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g0.5_e0.5_m0.1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 0.1,
+        "eta": 0.5,
+        "gamma": 0.5,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (0.5, 0.5, 0.1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g0.5_e0.5_m1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 1,
+        "eta": 0.5,
+        "gamma": 0.5,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (0.5, 0.5, 1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g0.5_e0.75_m0.1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 0.1,
+        "eta": 0.75,
+        "gamma": 0.5,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (0.5, 0.75, 0.1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g0.5_e0.75_m1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 1,
+        "eta": 0.75,
+        "gamma": 0.5,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (0.5, 0.75, 1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g1_e0.25_m0.1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 0.1,
+        "eta": 0.25,
+        "gamma": 1,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (1, 0.25, 0.1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g1_e0.25_m1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 1,
+        "eta": 0.25,
+        "gamma": 1,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (1, 0.25, 1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g1_e0.5_m0.1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 0.1,
+        "eta": 0.5,
+        "gamma": 1,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (1, 0.5, 0.1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g1_e0.5_m1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 1,
+        "eta": 0.5,
+        "gamma": 1,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (1, 0.5, 1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g1_e0.75_m0.1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 0.1,
+        "eta": 0.75,
+        "gamma": 1,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (1, 0.75, 0.1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g1_e0.75_m1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 1,
+        "eta": 0.75,
+        "gamma": 1,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (1, 0.75, 1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g2_e0.25_m0.1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 0.1,
+        "eta": 0.25,
+        "gamma": 2,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (2, 0.25, 0.1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g2_e0.25_m1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 1,
+        "eta": 0.25,
+        "gamma": 2,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (2, 0.25, 1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g2_e0.5_m0.1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 0.1,
+        "eta": 0.5,
+        "gamma": 2,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (2, 0.5, 0.1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g2_e0.5_m1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 1,
+        "eta": 0.5,
+        "gamma": 2,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (2, 0.5, 1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g2_e0.75_m0.1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 0.1,
+        "eta": 0.75,
+        "gamma": 2,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (2, 0.75, 0.1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g2_e0.75_m1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 1,
+        "eta": 0.75,
+        "gamma": 2,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (2, 0.75, 1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g10_e0.25_m0.1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 0.1,
+        "eta": 0.25,
+        "gamma": 10,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (10, 0.25, 0.1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g10_e0.25_m1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 1,
+        "eta": 0.25,
+        "gamma": 10,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (10, 0.25, 1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g10_e0.5_m0.1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 0.1,
+        "eta": 0.5,
+        "gamma": 10,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (10, 0.5, 0.1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g10_e0.5_m1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 1,
+        "eta": 0.5,
+        "gamma": 10,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (10, 0.5, 1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g10_e0.75_m0.1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 0.1,
+        "eta": 0.75,
+        "gamma": 10,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (10, 0.75, 0.1)",
+      "group": "sens"
+    },
+    {
+      "name": "SHM-FR-W_g10_e0.75_m1",
+      "fn": "shm_scgm",
+      "opts": {
+        "kind": "FR",
+        "rho": 50,
+        "nu": 0.05,
+        "r": 0.4,
+        "mu0": 1,
+        "eta": 0.75,
+        "gamma": 10,
+        "a0_rule": "scaled",
+        "alpha_min": 1E-10,
+        "ls": "wolfe",
+        "delta_w": 0.0001,
+        "sigma": 0.1
+      },
+      "source": "sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (10, 0.75, 1)",
+      "group": "sens"
+    }
+  ],
+  "suite": {
+    "lv06": "all",
+    "lv19": "all",
+    "cz": {
+      "images": [
+        [
+          "cameraman",
+          128
+        ],
+        [
+          "boat",
+          128
+        ],
+        [
+          "phantom",
+          128
+        ]
+      ],
+      "grid": [
+        [
+          "phi1",
+          "D0"
+        ],
+        [
+          "phi2",
+          "D0"
+        ],
+        [
+          "phi3",
+          "D0"
+        ],
+        [
+          "phi1",
+          "D1"
+        ],
+        [
+          "phi2",
+          "D1"
+        ],
+        [
+          "phi3",
+          "D1"
+        ],
+        [
+          "phi1",
+          "D2"
+        ],
+        [
+          "phi2",
+          "D2"
+        ],
+        [
+          "phi3",
+          "D2"
+        ]
+      ],
+      "beta": 0.001,
+      "alpha": 1,
+      "snr": 60,
+      "seeds": 1,
+      "starts": [
+        "observed"
+      ],
+      "solvers": [
+        "SHM-FR-W_g0.5_e0.25_m0.1",
+        "SHM-FR-W_g0.5_e0.25_m1",
+        "SHM-FR-W_g0.5_e0.5_m0.1",
+        "SHM-FR-W_g0.5_e0.5_m1",
+        "SHM-FR-W_g0.5_e0.75_m0.1",
+        "SHM-FR-W_g0.5_e0.75_m1",
+        "SHM-FR-W_g1_e0.25_m0.1",
+        "SHM-FR-W_g1_e0.25_m1",
+        "SHM-FR-W_g1_e0.5_m0.1",
+        "SHM-FR-W_g1_e0.5_m1",
+        "SHM-FR-W_g1_e0.75_m0.1",
+        "SHM-FR-W_g1_e0.75_m1",
+        "SHM-FR-W_g2_e0.25_m0.1",
+        "SHM-FR-W_g2_e0.25_m1",
+        "SHM-FR-W_g2_e0.5_m0.1",
+        "SHM-FR-W_g2_e0.5_m1",
+        "SHM-FR-W_g2_e0.75_m0.1",
+        "SHM-FR-W_g2_e0.75_m1",
+        "SHM-FR-W_g10_e0.25_m0.1",
+        "SHM-FR-W_g10_e0.25_m1",
+        "SHM-FR-W_g10_e0.5_m0.1",
+        "SHM-FR-W_g10_e0.5_m1",
+        "SHM-FR-W_g10_e0.75_m0.1",
+        "SHM-FR-W_g10_e0.75_m1"
+      ],
+      "table12": {
+        "image": [
+          "cameraman",
+          128
+        ],
+        "phi": "phi1",
+        "D": "D1",
+        "settings": [
+          [
+            0.001,
+            1,
+            45
+          ],
+          [
+            0.02,
+            0.5,
+            60
+          ]
+        ],
+        "starts": [
+          "flat0.0001",
+          "flat0.001",
+          "flat0.01",
+          "flat0.1",
+          "flat0.2",
+          "flat0.4",
+          "flat0.6",
+          "flat0.8",
+          "observed",
+          "random"
+        ]
+      }
+    }
+  },
+  "analysis": {
+    "profile_metrics": [
+      "iterations",
+      "nf",
+      "ng",
+      "nfg",
+      "time_wall"
+    ],
+    "tau_max": [],
+    "log_axis": true,
+    "titles": false,
+    "legend_loc": "below",
+    "legend_ncol": 4,
+    "font_size": 10.5,
+    "line_width": 1.6,
+    "fig_width": 6.3,
+    "fig_height": 3.6
+  },
+  "resolutions": [
+    "Chen-Zhou blur kernel a(i,j)=exp(-2(i/3)^2-2(j/3)^2) (7x7) is printed without normalisation; implemented normalised to sum 1 with reflective boundary.",
+    "Chen-Zhou Algorithm 2.2, Step 0: the exponent r of eps0*||g||^r is not given numerically; implemented with r=1 (the term is of order 1e-10 for any r).",
+    "Chen-Zhou direction: d^T z = 0, a non-finite direction or a non-descent direction is undefined in the paper; implemented as restart with -g and counted in 'restarts'.",
+    "Chen-Zhou y_k uses g_{k+1} evaluated at mu_{k+1} (mixed smoothing levels) as printed; SHM-SCGM uses the same-level difference.",
+    "Chen-Zhou potential phi3 = (|t|+alpha)^p: p is not given; implemented with p = 0.5.",
+    "SNR of the observed images: SNR = 10 log10( mean((A x_orig)^2) / noise variance ).",
+    "Images are resized (bicubic) to the stated size; 'phantom' is the modified Shepp-Logan phantom generated in code.",
+    "l1 salt-and-pepper model: f(x) = ||x-y||_1 + lam * sum_i phi((D1 x)_i), D1 first differences; lam and phi are ours (not fixed by a source).",
+    "Luksan-Vlcek problems come from the authors' Fortran sources (test06, test19) via tools/fortran2py.py; lv06 #6, lv19 #10, lv19 #21 are not run (reasons in the registry); lv19 #13 (Colville 1) and #14 (HS78) are excluded because f is unbounded below (the cubic and product terms outgrow the exact penalty, assumption (S1) fails), a decision made after the first full run, in which none of the 15 solvers solved them; rows already present for them are dropped by the analysis.",
+    "lv19 smoothing: abs -> Huber, max -> plus-function recursion, sqrt(u) -> sqrt(u+mu^2), branch-coded kinks -> plus function; gradients by forward-mode differentiation.",
+    "Failed line searches (trial limit reached: 150 trials weak Wolfe, 60 trials Armijo) end the run with status line_search_failure; the last unverified trial step is never accepted (manuscript Remark 3.2).",
+    "Stopping test, identical for all solvers: (z, mu) certified if mu <= eps_mu and ||grad f~(z, mu)|| <= eps_g, applied to the current pair and to (x_{k+1}, mu_k) with the old-level gradient before a threshold reduction (manuscript (3.6), Algorithm 1). The field 'exit' records which test fired (current / event).",
+    "Success rule: (a) certified stopping test within maxit iterations and the evaluation budgets; (b) on lv06 and lv19 additionally f(x) - f_ref <= gap_tol (1+|f_ref|) with f_ref the best final value found on the case by the 15 solvers of the first full benchmark (protocol key fref_solvers), so that adding solvers cannot move the reference; for the 'sens' preset f_ref is read from the main run (../final4).",
+    "ESA (Wang-Chen 2022) is applied to the same smoothing function f~ as all other solvers (their own smoothing of ||d_i u|| is not used); its stopping rule eta_k < tol is replaced by the common certified test; s0 (initial Armijo step) is not stated in the paper, ours = 1; iterations count Steps 1.1-1.5 once; 'restarts' counts rejected extrapolations (v = u_k).",
+    "Ablations SHM-FR-W-noalign (alignment test g^T g_{k-1} < r||g||^2 removed) and SHM-FR-W-sdrestart (restart branch d = -g): both keep the bounds of Lemma 4.1, so the theory still applies.",
+    "Smoothed maximum (lv06): the plus-function recursion uses the order in which the Fortran source defines the partial functions.",
+    "Timing: runs shorter than timing_short seconds are repeated (deterministically) up to timing_repeats calls and the median wall/CPU time is reported; timing_consistent=False flags a rerun whose counts differ.",
+    "Evaluations of f~ and of its gradient are counted separately; the true objective f used for reporting is not counted.",
+    "Accurate decrease test (sp family only; introduced after a first full run, in which the sp line searches failed at mu ~ 1e-4 for this reason): every sufficient-decrease test (weak Wolfe (W1), Armijo, ESA Step 1.3 comparison) uses f~(x_s) - f~(x) computed termwise without cancellation (SPProblem.ft_diff), counted as one evaluation of f~; the inequality tested is unchanged. Reason: near mu = 1e-4 the attainable decrease is below one ulp of f~ (~2e4), so the difference of the two computed sums decides the test by rounding. lv06, lv19 and cz are unchanged bit for bit (their decrease stays far above the rounding floor).",
+    "Cost measure: nf + ng (evaluations of f~ plus evaluations of its gradient), reported next to nf, ng, iterations and wall time.",
+    "Armijo with a safeguarded first trial step (solvers SHM-*-As and SD-As): a_k = min{1, 1.01 * 2 (f_k - f_{k-1}) / (g_k^T d_k)} (Nocedal-Wright Sect. 3.5, interpolation rule), clipped below at alpha_min = 1e-10, first trial 1 at k = 0; f_k - f_{k-1} is the decrease of f~ achieved by the last accepted step at the level of that line search (termwise on sp); 'a0_clipped' counts first trials clipped at alpha_min. The other Armijo solvers keep the first trial 1. (The scaled rule alpha_{k-1} g'd_{k-1}/g'd_k is also implemented, a0_armijo='scaled', but not used: on CB2 its first trials shrank to 4.5e-7, since backtracking cannot enlarge a step.)",
+    "Diagnosis of CZ-SCG-A: CZ-SCG-A-sdfb replaces a direction with g^T d > -0.95 ||g||^2 by -g (counted in 'descent_fallbacks'); CZ-SCG-A-same uses the same-level difference vector y_k = grad f~(x_{k+1}, mu_k) - grad f~(x_k, mu_k). At every line-search failure of any solver the column 'diag' records iteration, mu, f~, g^T d, ||g||, ||d||, cos(-g, d), branch, first and last trial step, the last computed difference f~(x + a d) - f~(x) and delta a g^T d (and, for CZ, d^T z and the two coefficients); these values are taken from quantities the solver computes anyway and do not change any decision or count.",
+    "Matched continuation (solvers *-m): mu0 = 1, eta = 0.5, gamma = 1 for CZ-SCG and ESA; all other parameters as in the original solvers. SHM-FR-W-g2 and SHM-FR-W-g100: SHM-FR-W with the thresholds gamma = 2 (Chen-Zhou) and gamma = 100 (Wang-Chen).",
+    "Boehm-Wright variable smoothing (BW-VS), cz and sp only: F_lam(x) = h(x) + g_lam(Ax) with the Moreau envelope g_lam of the outer function (cz: h = ||b - A x||^2, g = beta sum phi(D x); sp: h = 0, A = [I; D1], g = sum |u - y| + lam sum phi(v)); gradient (20) of their paper with the exact scalar prox of c phi (soft thresholding for |.|, monotone Newton for phi1-phi3); step 1/L_k, L_k = L_h + ||A||^2 / lam_k with L_h and ||A||^2 computed from the 1-D factors (eigenvalues); lam_k = (2 rho)^-1 k^(-1/3) with rho chosen so that our level mu_k = 2 lam_k (s_mu = env_{mu/2}|.| + mu/4) equals eps_mu at k = k_star = 10000 (half the iteration budget), i.e. rho = 1/(eps_mu k_star^(1/3)) = 464.2; this rho exceeds the weak-convexity modulus of g (checked per case), so their assumptions hold. Stopping: the common test on (x_{k+1}, mu_k) with grad f~ of the common smoothing, evaluated (and counted) only when mu_k <= eps_mu. rho, lam_1, L_h, ||A||^2 and the modulus of each run are recorded in 'diag'.",
+    "Sensitivity grid (preset 'sens'): SHM-FR-W with gamma in {0.5, 1, 2, 10}, eta in {0.25, 0.5, 0.75}, mu0 in {0.1, 1} on lv06, lv19 and cz (all 47 cases); the setting (1, 0.5, 1) is SHM-FR-W itself and is rerun inside the grid.",
+    "Performance profiles: the tau grid ends exactly at the largest finite ratio, so that every curve ends at the fraction of the cases that the solver solves."
+  ]
+}

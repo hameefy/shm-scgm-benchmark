@@ -1,0 +1,28 @@
+diag_sp_accurate_test  2026-11-27T22:18:43  MATLAB 2026b  threads=1  toy=0
+case sp|SP-hill-256-d0.5-abs-l1-s1, n = 65536
+
+[plain] status line_search_failure after 2254 iterations, nf 3279, ng 2676, mu 0.000488, time 54.0 s, 23.97 ms/iteration
+
+[search] k = 2254, mu = 0.000488, f = 18115.9, rounding unit of f~ = 3.64e-12, g'd = -3.05e-07, |d| = 0.000668, first trial 9.61e-05
+[search] replay: 150 trials, success = 0, last trial 3.09093e-06, last bracket [3.09093e-06, 3.09093e-06]
+[search] largest |right-hand side of (W1)| over the trials: 2.93e-15
+[grid] 460 step sizes in [3e-07, 0.000961]; quadrature error bound (largest cumulative) 2.25e-20
+[grid] computed differences take 88 distinct values in rounding units, from -4 to 454
+[grid] exact difference: minimum -1.14e-11 (-3.14 rounding units) at a = 7.41e-05
+[grid] (W1) and (W2) hold exactly at 40 points, in [6.83e-05, 0.000147]; with the computed difference at 1
+
+[accurate] status success after 4227 iterations, nf 5696, ng 4893, mu 6.1e-05, |grad| 8.96e-05, max trials/search 25, time 285.7 s, 67.59 ms/iteration
+[steps] k = 4224, a = 1.63e-05: plain 1.82e-11 (5 rounding units), termwise -1.17e-13, exact -1.17e-13 (bound 5e-22), rhs of (W1) -6.09e-17, (W1) exact: 1
+[steps] k = 4225, a = 6.2e-06: plain -6.91e-11 (-19 rounding units), termwise -7.46e-14, exact -7.46e-14 (bound 5e-22), rhs of (W1) -3.04e-17, (W1) exact: 1
+[steps] k = 4226, a = 6.02e-06: plain 3.64e-12 (1 rounding units), termwise -5.86e-14, exact -5.86e-14 (bound 8e-22), rhs of (W1) -1.52e-17, (W1) exact: 1
+[cost] time per iteration: plain 23.97 ms, accurate 67.59 ms, ratio 2.82
+
+[accuracy] 16 x 16 problem, potentials abs, phi1, phi2, phi3, mu in {1e-1, 1e-4}, 11 steps from 1e-01 to 1e-11
+[accuracy] self-check of the symbolic potentials against potential.m: largest relative difference 2.2e-16
+[accuracy] error / (200 eps (sum|Delta_i| + |Delta|)): termwise at most 0.00449, plain difference at most 1.05e+09
+[accuracy]   abs   termwise max 0.00319, plain max 1.61e+08
+[accuracy]   phi1  termwise max 0.00177, plain max 1.52e+08
+[accuracy]   phi2  termwise max 0.00449, plain max 1.06e+08
+[accuracy]   phi3  termwise max 0.00113, plain max 1.05e+09
+
+written: ..\results\matlab\diag_sp\diag_sp.txt
