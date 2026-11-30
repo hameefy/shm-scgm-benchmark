@@ -20,12 +20,35 @@ Not run (recorded in the registry with the reason):
             diverged on it and none solved it.
   lv19 #14  HS78: the product x1 x2 x3 x4 x5 outgrows the penalty, f unbounded below; excluded as #13.
 """
+import importlib
+
 import numpy as np
 
 from ..smoothing import smooth_max
-from . import lv_gen06 as G06
-from . import lv_gen19 as G19
 from .fruntime import Dual, set_mu
+
+
+class _Generated:
+    """Lazy access to a generated module (lv_gen06 / lv_gen19).  These translations of the Luksan-Vlcek Fortran
+    sources are not distributed; the module is imported on first use, so that the other problem families work
+    without it."""
+
+    def __init__(self, name):
+        self._name, self._mod = name, None
+
+    def __getattr__(self, attr):
+        if self._mod is None:
+            try:
+                self._mod = importlib.import_module("." + self._name, __package__)
+            except ImportError as err:
+                raise ImportError("shmbench/problems/%s.py is not distributed with this repository; regenerate it "
+                                  "from the Luksan-Vlcek Fortran sources (README, section 'Test problems')"
+                                  % self._name) from err
+        return getattr(self._mod, attr)
+
+
+G06 = _Generated("lv_gen06")
+G19 = _Generated("lv_gen19")
 
 NOT_RUN = {("lv06", 6): "source inconsistent: partial function and gradient disagree",
            ("lv19", 10): "defined by branches on the variables, no smoothing available",

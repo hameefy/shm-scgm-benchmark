@@ -29,6 +29,8 @@ def instance_file(case_id):
 def export_instance(case, out_dir):
     spec = case["spec"]
     path = os.path.join(out_dir, "instances", instance_file(case["case_id"]))
+    if spec["kind"] not in ("cz", "sp"):
+        return None            # lv cases are built in MATLAB; no instance file
     if os.path.exists(path):
         return path
     p, x0 = instantiate(spec)
