@@ -28,7 +28,8 @@ CZ_OPTS = dict(eps0=1e-10, rr=1.0,
                cz_y="printed",       # "printed": y_k with g_{k+1} at mu_{k+1} after a reduction; "same": same-level y_k
                descent_c=None)       # None: fallback to -g only if g^T d >= 0; c: also if g^T d > -c ||g||^2
 ESA_OPTS = dict(s0=1.0)
-BW_OPTS = dict(k_star=None)          # Boehm-Wright: iteration at which mu (ours) reaches eps_mu; None = maxit
+BW_OPTS = dict(k_star=None,          # Boehm-Wright: iteration at which mu (ours) reaches eps_mu; None = maxit
+               mu_match=False)       # True: mu_k = 2 beta phi'(0+) lam_k (cz; R4, M4); False: mu_k = 2 lam_k
 STATUSES = ("success", "max_iterations", "max_function_evaluations", "line_search_failure", "numerical_error",
             "stalled", "invalid_initial_point", "implementation_error")
 
@@ -411,11 +412,13 @@ def _run_esa(problem, x0, options):
     return _result(problem, orc, u, mu, k, status, msg, log, t0, c0, g_out)
 
 
-def bw_schedule(eps_mu, k_star):
+def bw_schedule(eps_mu, k_star, scale=1.0):
     """Smoothing schedule of Boehm-Wright Alg. 1, lam_k = (2 rho)^-1 k^(-1/3), with rho fixed so that our level
-    mu_k = 2 lam_k (s_mu = env_{mu/2}|.| + mu/4) reaches eps_mu exactly at k = k_star:
-    mu_k = eps_mu (k_star/k)^(1/3),  lam_k = mu_k / 2,  rho = 1 / (2 lam_1) = 1 / (eps_mu k_star^(1/3))."""
-    lam1 = 0.5 * eps_mu * float(k_star) ** (1.0 / 3.0)
+    mu_k = 2 scale lam_k (s_mu = env_{mu/2}|.| + mu/4) reaches eps_mu exactly at k = k_star:
+    mu_k = eps_mu (k_star/k)^(1/3),  lam_k = mu_k / (2 scale),  rho = 1 / (2 lam_1) = scale / (eps_mu k_star^(1/3)).
+    scale = 1 is the convention of the main benchmark; scale = beta phi'(0+) (cz, option mu_match) matches the
+    Huber width of the envelope of beta phi (R4, M4)."""
+    lam1 = 0.5 * eps_mu * float(k_star) ** (1.0 / 3.0) / scale
     return lam1, 1.0 / (2.0 * lam1)
 
 
@@ -432,11 +435,16 @@ def _run_bw(problem, x0, options):
     t0, c0 = time.perf_counter(), time.process_time()
     log = _new_log()
     k_star = o["k_star"] if o["k_star"] is not None else o["maxit"]
-    lam1, rho = bw_schedule(o["eps_mu"], k_star)
     c = problem.bw_constants()
+    scale = 1.0
+    if o["mu_match"]:
+        scale = float(c.get("mu_scale", float("nan")))
+        if not (np.isfinite(scale) and scale > 0.0):
+            raise ValueError("Boehm-Wright: mu_match needs a positive mu_scale of the problem (cz only)")
+    lam1, rho = bw_schedule(o["eps_mu"], k_star, scale)
     if rho < c["rho_true"]:
         raise ValueError("Boehm-Wright: chosen rho %.3g below the weak-convexity modulus %.3g" % (rho, c["rho_true"]))
-    status, msg, k, g_test, mu = "max_iterations", "", 0, None, 2.0 * lam1
+    status, msg, k, g_test, mu = "max_iterations", "", 0, None, 2.0 * scale * lam1
     dec = {}                                                            # decisions of the current pass (RECORDER only)
     try:
         while k < o["maxit"]:
@@ -445,7 +453,7 @@ def _run_bw(problem, x0, options):
                 _record(dict(k=k, x=x, mu=mu, g_test=g_test, nf=orc.nf, ng=orc.ng, log=_log_snap(log)), dec)
             kk = k + 1                                                  # their index k = 1, 2, ...
             lam = lam1 * float(kk) ** (-1.0 / 3.0)
-            mu = 2.0 * lam if kk != k_star else o["eps_mu"]             # exact at k_star (no rounding above eps_mu)
+            mu = 2.0 * scale * lam if kk != k_star else o["eps_mu"]     # exact at k_star (no rounding above eps_mu)
             dec["mu"] = mu
             if o["max_ng"] is not None and orc.ng >= o["max_ng"]:
                 raise BudgetExceeded("gradient evaluations")
@@ -473,8 +481,9 @@ def _run_bw(problem, x0, options):
     except (OverflowError, FloatingPointError, ZeroDivisionError) as e:
         status, msg = "numerical_error", "%s: %s" % (type(e).__name__, e)
         dec["outcome"] = status
+    extra = dict(mu_scale=scale) if o["mu_match"] else {}               # default runs: diagnostics unchanged
     log["diag"] = _diag_json(rho=rho, lam1=lam1, k_star=k_star, L_h=c["L_h"], normA2=c["normA2"],
-                             rho_true=c["rho_true"])
+                             rho_true=c["rho_true"], **extra)
     return _result(problem, orc, x, mu, k, status, msg, log, t0, c0, g_test)
 
 

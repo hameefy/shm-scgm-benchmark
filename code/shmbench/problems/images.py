@@ -306,9 +306,12 @@ class CZProblem:
 
     # Boehm-Wright structure: h(x) = ||b - A x||^2, g(D x) = beta sum phi((D x)_i)
     def bw_constants(self):
-        """L_h = 2 ||A||^2 with ||A|| = ||A1||^2 (A = A1 (x) A1); ||D||^2; weak-convexity modulus beta * M_phi."""
+        """L_h = 2 ||A||^2 with ||A|| = ||A1||^2 (A = A1 (x) A1); ||D||^2; weak-convexity modulus beta * M_phi;
+        mu_scale = beta phi'(0+): near 0 the envelope of beta phi with parameter lam is a Huber function of width
+        mu = 2 beta phi'(0+) lam in our parametrisation (s_mu = env_{mu/2}|.| + mu/4); used only with mu_match (R4, M4)."""
         s1 = _lmax_gram(self.A1)                                   # ||A1||^2
-        return dict(L_h=2.0 * s1 * s1, normA2=_diff_norm2(self.D.kind, self.n), rho_true=self.beta * self.pot.weak_modulus())
+        return dict(L_h=2.0 * s1 * s1, normA2=_diff_norm2(self.D.kind, self.n), rho_true=self.beta * self.pot.weak_modulus(),
+                    mu_scale=self.beta * self.pot.d0)
 
     def bw_grad(self, x, lam):
         X = x.reshape(self.n, self.n)

@@ -20,7 +20,8 @@ P.ft = @(x, mu) cz_value(toX(x), A, B, beta, D, H, @(t) pot.phi_mu(t, mu));
 P.gt = @(x, mu) cz_grad(toX(x), A, At, B, beta, D, H, @(t) pot.dphi_mu(t, mu));
 % Boehm-Wright structure: h(x) = ||B - A x||^2, g(D x) = beta sum phi((D x)_i)
 s1 = H.lmax_gram(A1);                                     % ||A1||^2, ||A|| = ||A1||^2 (A = A1 (x) A1)
-C = struct('L_h', 2.0 * s1 * s1, 'normA2', H.diff_norm2(D.kind, n), 'rho_true', beta * pot.M);
+C = struct('L_h', 2.0 * s1 * s1, 'normA2', H.diff_norm2(D.kind, n), 'rho_true', beta * pot.M, ...
+    'mu_scale', beta * pot.d0);                           % Huber width of env(beta phi): mu = 2 beta phi'(0+) lam (M4)
 P.bw_constants = @() C;
 P.bw_grad = @(x, lam) cz_bw_grad(toX(x), A, At, B, beta, D, H, pot, lam);
 X0 = S.X0;

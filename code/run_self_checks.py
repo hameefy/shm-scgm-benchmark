@@ -721,6 +721,30 @@ def _():
         pass
 
 
+@check("Boehm-Wright mu_match (R4, M4): mu_k = 2 beta phi'(0+) lam_k reaches eps_mu at k_star; scale 1 is the "
+       "default schedule bit for bit; rho >= modulus; refused without mu_scale")
+def _():
+    for k in (2500, 10000, 20000):
+        assert S.bw_schedule(1e-4, k) == S.bw_schedule(1e-4, k, 1.0)
+    for args in (("phantom", 8, "phi1", "D1", 0.001, 1.0, 60, 1), ("phantom", 8, "phi3", "D2", 0.02, 0.5, 45, 2)):
+        p = images.CZProblem(*args)
+        c = p.bw_constants()
+        assert abs(c["mu_scale"] - p.beta * p.pot.d0) == 0.0
+        lam1, rho = S.bw_schedule(1e-4, 30, c["mu_scale"])
+        assert abs(2 * c["mu_scale"] * lam1 * 30 ** (-1.0 / 3.0) - 1e-4) < 1e-17 and rho >= c["rho_true"]
+        r = S.bw_vs(p, p.x0_observed.copy(), dict(maxit=60, k_star=30, mu_match=True, eps_mu=1e-4, eps_g=1e9))
+        assert r["status"] == "success" and r["iterations"] == 30 and r["mu_final"] == 1e-4, (r["status"], r["iterations"])
+        assert '"mu_scale"' in r["diag"]
+        r0 = S.bw_vs(p, p.x0_observed.copy(), dict(maxit=20, k_star=30, eps_mu=1e-4, eps_g=1e9))
+        assert "mu_scale" not in r0["diag"]                     # default runs: diagnostics unchanged
+    sp = images.SPProblem("phantom", 8, 0.5, 1.0, "abs", 1)
+    try:
+        S.bw_vs(sp, sp.x0_observed.copy(), dict(maxit=5, mu_match=True))
+        raise AssertionError("mu_match accepted a problem without mu_scale")
+    except ValueError:
+        pass
+
+
 @check("CZ variants: descent_c=None and cz_y='printed' reproduce CZ-SCG-A; 'sdfb' counts fallbacks; 'same' "
        "differs only through y_k after a reduction")
 def _():

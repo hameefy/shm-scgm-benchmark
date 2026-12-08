@@ -13,7 +13,7 @@ switch which
     case 'esa'
         o.s0 = 1.0;
     case 'bw'
-        o.k_star = [];
+        o.k_star = []; o.mu_match = false;           % mu_match: mu_k = 2 beta phi'(0+) lam_k (cz; R4, M4)
     otherwise
         error('shm:option', 'unknown defaults %s', which);
 end

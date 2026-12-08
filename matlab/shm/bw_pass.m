@@ -9,7 +9,8 @@ done = false;
 try
     kk = S.k + 1;
     lam = B.lam1 * kk ^ (-1.0 / 3.0);
-    if kk ~= B.k_star, S.mu = 2.0 * lam; else, S.mu = o.eps_mu; end      % exact at k_star
+    if isfield(B, 'scale'), sc = B.scale; else, sc = 1.0; end           % R4, M4 (mu_match); 1 = main benchmark
+    if kk ~= B.k_star, S.mu = 2.0 * sc * lam; else, S.mu = o.eps_mu; end % exact at k_star
     dec.mu = S.mu;
     if orc.ng >= orc.max_ng
         error('shm:budget', 'gradient evaluations');

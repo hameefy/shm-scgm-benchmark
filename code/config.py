@@ -149,6 +149,25 @@ SENS_SOLVERS = [dict(name=grid_name(g, e, m), fn="shm_scgm",
                      source="sensitivity grid of SHM-FR-W (gamma, eta, mu0) = (%g, %g, %g)" % (g, e, m), group="sens")
                 for g, e, m in GRID]
 
+# R4 (comment M4): sensitivity of BW-VS to its parameter rho (varpi in the paper), separate preset 'bwsens'.
+# (i) the convention of the main benchmark, mu_k = 2 lam_k, with k_star in BW_KSTAR (rho = 1/(eps_mu k_star^(1/3)):
+#     737, 585 and 368; k_star = 20000 = maxit gives the smallest rho for which mu_k reaches eps_mu within the
+#     iteration limit); BW-VS itself (k_star = 10000, rho = 464.2) is in final4 and is not rerun;
+# (ii) cz only: mu_match, mu_k = 2 beta phi'(0+) lam_k, the Huber width of the envelope of beta phi near 0, with
+#     rho = beta phi'(0+) / (eps_mu k_star^(1/3)) per case (for example 0.464 for beta = 0.001, phi'(0+) = 1, against
+#     the modulus beta M_phi = 0.002); the code checks rho >= modulus in every run.
+BW_KSTAR = (2500, 5000, 20000)
+BW_KSTAR_MATCH = (2500, 5000, 10000)
+BW_SENS_SOLVERS = (
+    [dict(name="BW-VS-k%d" % k, fn="bw_vs", opts=dict(k_star=k), families=("cz", "sp"),
+          source="Boehm-Wright 2021, Alg. 1, as BW-VS but k_star = %d (rho = %.1f)" % (k, 1.0 / (1e-4 * k ** (1 / 3))),
+          group="bwsens") for k in BW_KSTAR]
+    + [dict(name="BW-VS-match-k%d" % k, fn="bw_vs", opts=dict(k_star=k, mu_match=True), families=("cz",),
+            source="Boehm-Wright 2021, Alg. 1, mu_k = 2 beta phi'(0+) lam_k (Huber width of env(beta phi)), "
+                   "reaches eps_mu at k_star = %d" % k, group="bwsens") for k in BW_KSTAR_MATCH])
+SUITES["bwsens"] = dict(cz=dict(SUITES["full"]["cz"], solvers=[s["name"] for s in BW_SENS_SOLVERS]),
+                        sp=dict(SUITES["full"]["sp"], solvers=["BW-VS-k%d" % k for k in BW_KSTAR]))
+
 # figures are made at the text width of the manuscript (A4, 2.5 cm margins: 16.0 cm = 6.3 in) and included at
 # width=\textwidth, so that the font sizes below are the printed sizes
 ANALYSIS = dict(profile_metrics=("iterations", "nf", "ng", "nfg", "time_wall"), tau_max=None, log_axis=True,
@@ -158,7 +177,8 @@ ANALYSIS = dict(profile_metrics=("iterations", "nf", "ng", "nfg", "time_wall"), 
 
 def get_config(preset="smoke"):
     cfg = dict(preset=preset, protocol=copy.deepcopy(PROTOCOL),
-               solvers=copy.deepcopy(SENS_SOLVERS if preset == "sens" else SOLVERS),
+               solvers=copy.deepcopy(SENS_SOLVERS if preset == "sens" else
+                                     BW_SENS_SOLVERS if preset == "bwsens" else SOLVERS),
                suite=copy.deepcopy(SUITES[preset]), analysis=copy.deepcopy(ANALYSIS))
     if preset == "sens":          # f_ref from the 15 reference solvers of the main run (folder next to sens/)
         cfg["protocol"]["fref_dir"] = os.path.join("..", "final4")

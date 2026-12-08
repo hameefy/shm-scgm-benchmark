@@ -65,24 +65,26 @@ def group_rule(name, ncol):
 
 
 def table_solved(d, res):
-    """Solved cases per family; -- = not run on that family; total = solved / runs."""
+    """Solved cases per family; -- = not run on that family; total = solved / runs; certificate alone = runs that
+    end with a certified pair within the budgets, without the objective-gap test on lv06 and lv19 (R4, M1)."""
     cases = d.groupby("family")["case_id"].nunique()
-    nc = len(FAMS) + 2
+    nc = len(FAMS) + 3
     lines = [header(res), r"\begin{tabular}{l" + "r" * (nc - 1) + "}", r"\toprule",
-             "solver & " + " & ".join("%s (%d)" % (f, cases[f]) for f in FAMS) + r" & total \\"]
+             "solver & " + " & ".join("%s (%d)" % (f, cases[f]) for f in FAMS) + r" & total & certificate alone \\"]
     for gname, ss in GROUPS:
         lines += [r"\midrule", group_rule(gname, nc)]
         for s in ss:
-            row, tot, ran = [], 0, 0
+            row, tot, ran, cert = [], 0, 0, 0
             for f in FAMS:
                 x = d[(d.family == f) & (d.solver == s)]
                 if len(x):
                     row.append(str(int(x.solved.sum())))
                     tot += int(x.solved.sum())
+                    cert += int(x.success_a.sum())
                     ran += len(x)
                 else:
                     row.append("--")
-            lines.append("%s & %s & %d/%d \\\\" % (s, " & ".join(row), tot, ran))
+            lines.append("%s & %s & %d/%d & %d/%d \\\\" % (s, " & ".join(row), tot, ran, cert, ran))
     lines += [r"\bottomrule", r"\end{tabular}"]
     return "\n".join(lines) + "\n"
 
