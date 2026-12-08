@@ -6,7 +6,9 @@ Reads <final4>/tables/runs_with_success.csv (row BW-VS, rho = 464.2) and <bwsens
 (preset 'bwsens', written by matlab/analysis/analyse_all.m) and writes <out>/tables/supp_bwsens.tex: per variant and
 image family the parameter rho (varpi in the paper; range over the cases for mu_match), the number of certified
 cases, the medians over all runs of the final smoothing level, of the final norm of grad f~ and of the gradient
-evaluations, and the mean PSNR.
+evaluations, and the mean PSNR.  BW-VS-k10000 is a control with the options of BW-VS, run with the MATLAB release of
+the bwsens runs (final4 was run with R2025b); the script prints, per family, how many cases give the same status,
+iterations and n_g as BW-VS in final4, and the largest relative differences of mu_final, gnorm_final and f_final.
 """
 import json
 import os
@@ -15,7 +17,7 @@ import sys
 import numpy as np
 import pandas as pd
 
-ORDER = ["BW-VS-k2500", "BW-VS-k5000", "BW-VS", "BW-VS-k20000",
+ORDER = ["BW-VS-k2500", "BW-VS-k5000", "BW-VS", "BW-VS-k10000", "BW-VS-k20000",
          "BW-VS-match-k2500", "BW-VS-match-k5000", "BW-VS-match-k10000"]
 
 
@@ -53,6 +55,34 @@ def rho_text(x):
     return ("%.4g" % lo) if abs(hi - lo) <= 1e-9 * max(1.0, abs(hi)) else ("%.3g--%.3g" % (lo, hi))
 
 
+def rel(a, b):
+    a, b = np.asarray(a, float), np.asarray(b, float)
+    with np.errstate(divide="ignore", invalid="ignore"):
+        r = np.abs(a - b) / np.maximum(np.abs(b), 1e-300)
+    r[(a == b)] = 0.0
+    return float(np.nanmax(r)) if r.size else float("nan")
+
+
+def control(d):
+    """Compare the control BW-VS-k10000 (bwsens) with BW-VS (final4) case by case."""
+    a = d[d.solver == "BW-VS"].set_index("case_id")
+    b = d[d.solver == "BW-VS-k10000"].set_index("case_id")
+    common = a.index.intersection(b.index)
+    if not len(common):
+        print("control: no BW-VS-k10000 runs found")
+        return
+    for fam in ("cz", "sp"):
+        c = [i for i in common if a.loc[i, "family"] == fam]
+        if not c:
+            continue
+        x, y = a.loc[c], b.loc[c]
+        same = ((x.status == y.status) & (x.iterations == y.iterations) & (x.ng == y.ng)).sum()
+        print("control %s: %d cases; same status, iterations and n_g in %d; certified %d (final4) vs %d (control); "
+              "max rel. diff mu_final %.1e, gnorm_final %.1e, f_final %.1e"
+              % (fam, len(c), same, int(x.success_a.sum()), int(y.success_a.sum()),
+                 rel(y.mu_final, x.mu_final), rel(y.gnorm_final, x.gnorm_final), rel(y.f_final, x.f_final)))
+
+
 def main(final4, bwsens, out):
     d = pd.concat([load(final4, ["BW-VS"]), load(bwsens)], ignore_index=True)
     unknown = sorted(set(d.solver) - set(ORDER))
@@ -80,6 +110,7 @@ def main(final4, bwsens, out):
         fh.write("\n".join(lines) + "\n")
     print("\n".join(lines[1:]))
     print("wrote %s" % os.path.join(out, "tables", "supp_bwsens.tex"))
+    control(d)
 
 
 if __name__ == "__main__":
