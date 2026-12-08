@@ -1,0 +1,80 @@
+SHM-SCGM benchmark protocol
+============================
+
+preset: full
+python: 3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]
+platform: Windows-10-10.0.26300-SP0
+processor: Intel64 Family 6 Model 198 Stepping 2, GenuineIntel; logical cpus: 24
+numpy 2.4.6, scipy 1.17.0, pandas 3.0.0, matplotlib 3.10.8
+threading env: OMP_NUM_THREADS=1, MKL_NUM_THREADS=1, OPENBLAS_NUM_THREADS=1
+
+PROTOCOL
+  eps_mu = 0.0001
+  eps_g = 0.0001
+  maxit = 20000
+  max_nf = 50000
+  max_ng = 50000
+  gap_tol = 0.0001
+  gap_families = ('lv06', 'lv19')
+  timing_repeats = 5
+  timing_short = 1.0
+  timing = median of timing_repeats calls for runs shorter than timing_short s, else one call; no warm-up (pure NumPy)
+
+SOLVERS (name: parameters; source)
+  SHM-FR-W: {"a0_rule": "scaled", "alpha_min": 1e-10, "delta_w": 0.0001, "eta": 0.5, "gamma": 1.0, "kind": "FR", "ls": "wolfe", "mu0": 1.0, "nu": 0.05, "r": 0.4, "rho": 50.0, "sigma": 0.1}; HM-SCGM direction + this paper
+  SHM-HS-W: {"a0_rule": "scaled", "alpha_min": 1e-10, "delta_w": 0.0001, "eta": 0.5, "gamma": 1.0, "kind": "HS", "ls": "wolfe", "mu0": 1.0, "nu": 0.05, "r": 0.4, "rho": 50.0, "sigma": 0.1}; HM-SCGM direction + this paper
+  SHM-DY-W: {"a0_rule": "scaled", "alpha_min": 1e-10, "delta_w": 0.0001, "eta": 0.5, "gamma": 1.0, "kind": "DY", "ls": "wolfe", "mu0": 1.0, "nu": 0.05, "r": 0.4, "rho": 50.0, "sigma": 0.1}; HM-SCGM direction + this paper
+  SHM-PRP-W: {"a0_rule": "scaled", "alpha_min": 1e-10, "delta_w": 0.0001, "eta": 0.5, "gamma": 1.0, "kind": "PRP", "ls": "wolfe", "mu0": 1.0, "nu": 0.05, "r": 0.4, "rho": 50.0, "sigma": 0.1}; HM-SCGM direction + this paper
+  SHM-FR-A: {"a0_rule": "scaled", "alpha_min": 1e-10, "delta_a": 0.0001, "eta": 0.5, "gamma": 1.0, "kind": "FR", "ls": "armijo", "mu0": 1.0, "nu": 0.05, "r": 0.4, "rho": 50.0, "tau": 0.5}; HM-SCGM direction + this paper
+  SHM-HS-A: {"a0_rule": "scaled", "alpha_min": 1e-10, "delta_a": 0.0001, "eta": 0.5, "gamma": 1.0, "kind": "HS", "ls": "armijo", "mu0": 1.0, "nu": 0.05, "r": 0.4, "rho": 50.0, "tau": 0.5}; HM-SCGM direction + this paper
+  SHM-DY-A: {"a0_rule": "scaled", "alpha_min": 1e-10, "delta_a": 0.0001, "eta": 0.5, "gamma": 1.0, "kind": "DY", "ls": "armijo", "mu0": 1.0, "nu": 0.05, "r": 0.4, "rho": 50.0, "tau": 0.5}; HM-SCGM direction + this paper
+  SHM-PRP-A: {"a0_rule": "scaled", "alpha_min": 1e-10, "delta_a": 0.0001, "eta": 0.5, "gamma": 1.0, "kind": "PRP", "ls": "armijo", "mu0": 1.0, "nu": 0.05, "r": 0.4, "rho": 50.0, "tau": 0.5}; HM-SCGM direction + this paper
+  SHM-FR-W-noalign: {"a0_rule": "scaled", "align": false, "alpha_min": 1e-10, "delta_w": 0.0001, "eta": 0.5, "gamma": 1.0, "kind": "FR", "ls": "wolfe", "mu0": 1.0, "nu": 0.05, "r": 0.4, "rho": 50.0, "sigma": 0.1}; ablation of this paper (Lemma 4.1 still holds)
+  SHM-FR-W-sdrestart: {"a0_rule": "scaled", "alpha_min": 1e-10, "delta_w": 0.0001, "eta": 0.5, "gamma": 1.0, "kind": "FR", "ls": "wolfe", "mu0": 1.0, "nu": 0.05, "r": 0.4, "restart": "sd", "rho": 50.0, "sigma": 0.1}; ablation of this paper (Lemma 4.1 still holds)
+  SD-W: {"a0_rule": "scaled", "alpha_min": 1e-10, "delta_w": 0.0001, "eta": 0.5, "gamma": 1.0, "ls": "wolfe", "mu0": 1.0, "sigma": 0.1}; steepest descent, same smoothing, mu rule, line search and stopping test (ours)
+  SD-A: {"a0_rule": "scaled", "alpha_min": 1e-10, "delta_a": 0.0001, "eta": 0.5, "gamma": 1.0, "ls": "armijo", "mu0": 1.0, "tau": 0.5}; steepest descent, same smoothing, mu rule, line search and stopping test (ours)
+  CZ-SCG-W: {"delta_w": 0.0001, "eps0": 1e-10, "eta": 0.5, "gamma": 2.0, "ls": "wolfe", "mu0": 1.0, "rr": 1.0, "sigma": 0.1}; Chen-Zhou 2010, Alg. 2.2 with weak Wolfe (their Remark 2.4); Wolfe constants ours
+  CZ-SCG-A: {"delta_a": 0.1, "eps0": 1e-10, "eta": 0.5, "gamma": 2.0, "ls": "armijo", "mu0": 1.0, "rr": 1.0, "tau": 0.4}; Chen-Zhou 2010, Alg. 2.2: Armijo with rho=0.4, delta=0.1 as printed
+  ESA-WC: {"delta_a": 0.001, "eta": 0.5, "gamma": 100.0, "mu0": 0.01, "s0": 1.0, "tau": 0.25}; Wang-Chen 2022, ESA, Sect. 4.1.1 values: delta=0.001, rho=0.25, eta0=0.01, tau=100, tau1=0.5; s0 not stated (ours: 1)
+
+SUITE
+  {"lv06": "all", "lv19": "all", "cz": {"images": [["cameraman", 128], ["boat", 128], ["phantom", 128]], "grid": [["phi1", "D0"], ["phi2", "D0"], ["phi3", "D0"], ["phi1", "D1"], ["phi2", "D1"], ["phi3", "D1"], ["phi1", "D2"], ["phi2", "D2"], ["phi3", "D2"]], "beta": 0.001, "alpha": 1.0, "snr": 60, "seeds": [1], "starts": ["observed"], "solvers": ["SHM-FR-W", "SHM-FR-A", "SD-W", "SD-A", "CZ-SCG-W", "CZ-SCG-A", "ESA-WC"], "table12": {"image": ["cameraman", 128], "phi": "phi1", "D": "D1", "settings": [[0.001, 1.0, 45], [0.02, 0.5, 60]], "starts": ["flat0.0001", "flat0.001", "flat0.01", "flat0.1", "flat0.2", "flat0.4", "flat0.6", "flat0.8", "observed", "random"]}}, "sp": {"images": [["cameraman", 256], ["hill", 256], ["man", 256], ["boat", 256]], "densities": [0.5, 0.9], "lam": 1.0, "phis": ["abs", "phi2"], "seeds": [1], "solvers": ["SHM-FR-W", "SHM-FR-A", "SD-W", "SD-A", "CZ-SCG-W", "CZ-SCG-A", "ESA-WC"]}}
+
+ANALYSIS
+  {"profile_metrics": ["iterations", "nf", "ng", "time_wall"], "tau_max": null, "log_axis": true, "titles": false, "legend_loc": "lower right", "font_size": 11, "line_width": 1.6}
+
+RESOLUTIONS OF AMBIGUITIES AND CHOICES
+  - Chen-Zhou blur kernel a(i,j)=exp(-2(i/3)^2-2(j/3)^2) (7x7) is printed without normalisation; implemented normalised to sum 1 with reflective boundary.
+  - Chen-Zhou Algorithm 2.2, Step 0: the exponent r of eps0*||g||^r is not given numerically; implemented with r=1 (the term is of order 1e-10 for any r).
+  - Chen-Zhou direction: d^T z = 0, a non-finite direction or a non-descent direction is undefined in the paper; implemented as restart with -g and counted in 'restarts'.
+  - Chen-Zhou y_k uses g_{k+1} evaluated at mu_{k+1} (mixed smoothing levels) as printed; SHM-SCGM uses the same-level difference.
+  - Chen-Zhou potential phi3 = (|t|+alpha)^p: p is not given; implemented with p = 0.5.
+  - SNR of the observed images: SNR = 10 log10( mean((A x_orig)^2) / noise variance ).
+  - Images are resized (bicubic) to the stated size; 'phantom' is the modified Shepp-Logan phantom generated in code.
+  - l1 salt-and-pepper model: f(x) = ||x-y||_1 + lam * sum_i phi((D1 x)_i), D1 first differences; lam and phi are ours (not fixed by a source).
+  - Luksan-Vlcek problems come from the authors' Fortran sources (test06, test19) via tools/fortran2py.py; lv06 #6, lv19 #10, lv19 #21 are not run (reasons in the registry).
+  - lv19 smoothing: abs -> Huber, max -> plus-function recursion, sqrt(u) -> sqrt(u+mu^2), branch-coded kinks -> plus function; gradients by forward-mode differentiation.
+  - Failed line searches (trial limit reached: 150 trials weak Wolfe, 60 trials Armijo) end the run with status line_search_failure; the last unverified trial step is never accepted (manuscript Remark 3.2).
+  - Stopping test, identical for all solvers: (z, mu) certified if mu <= eps_mu and ||grad f~(z, mu)|| <= eps_g, applied to the current pair and to (x_{k+1}, mu_k) with the old-level gradient before a threshold reduction (manuscript (3.6), Algorithm 1). The field 'exit' records which test fired (current / event).
+  - Success rule: (a) certified stopping test within maxit iterations and the evaluation budgets; (b) on lv06 and lv19 additionally f(x) - f_ref <= gap_tol (1+|f_ref|) with f_ref the best final value found by any solver on the case.
+  - ESA (Wang-Chen 2022) is applied to the same smoothing function f~ as all other solvers (their own smoothing of ||d_i u|| is not used); its stopping rule eta_k < tol is replaced by the common certified test; s0 (initial Armijo step) is not stated in the paper, ours = 1; iterations count Steps 1.1-1.5 once; 'restarts' counts rejected extrapolations (v = u_k).
+  - Ablations SHM-FR-W-noalign (alignment test g^T g_{k-1} < r||g||^2 removed) and SHM-FR-W-sdrestart (restart branch d = -g): both keep the bounds of Lemma 4.1, so the theory still applies.
+  - Smoothed maximum (lv06): the plus-function recursion uses the order in which the Fortran source defines the partial functions.
+  - Timing: runs shorter than timing_short seconds are repeated (deterministically) up to timing_repeats calls and the median wall/CPU time is reported; timing_consistent=False flags a rerun whose counts differ.
+  - Evaluations of f~ and of its gradient are counted separately; the true objective f used for reporting is not counted.
+  - Accurate decrease test (sp family only; introduced after a first full run, in which the sp line searches failed at mu ~ 1e-4 for this reason): every sufficient-decrease test (weak Wolfe (W1), Armijo, ESA Step 1.3 comparison) uses f~(x_s) - f~(x) computed termwise without cancellation (SPProblem.ft_diff), counted as one evaluation of f~; the inequality tested is unchanged. Reason: near mu = 1e-4 the attainable decrease is below one ulp of f~ (~2e4), so the difference of the two computed sums decides the test by rounding. lv06, lv19 and cz are unchanged bit for bit (their decrease stays far above the rounding floor).
+
+LEVEL-BOUNDEDNESS CHECK (Remark 7.2(b)): smallest singular value of the 1-D blur matrix of the cz family
+  side 128: sigma_min = 4.738e-04 (A = A1 kron A1 has sigma_min = 2.245e-07; > 0 means full rank, f level-bounded)
+  sp family: A = I (full rank).
+
+SKIPPED
+  - lv06 #6 not run: source inconsistent: partial function and gradient disagree
+  - lv19 #10 not run: defined by branches on the variables, no smoothing available
+  - lv19 #21 not run: needs data file TEST19.DAT
+
+RUN 2026-11-15T12:24:23: families=['lv06', 'lv19'] solvers=all workers=1 a0_rule=config
+
+RUN 2026-11-15T20:46:44: families=['cz', 'sp'] solvers=all workers=4 a0_rule=config
+
+RUN 2026-11-16T09:54:19: families=['cz', 'sp'] solvers=all workers=4 a0_rule=config

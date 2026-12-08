@@ -25,6 +25,7 @@ Archived version (1.0.0): https://doi.org/10.5281/zenodo.24674573 (Zenodo).
 | `results/matlab/sens/` | sensitivity grid of SHM-FR-W over (gamma, eta, mu0) | Section 8.4; supplement S7 |
 | `results/matlab/diag_ls/` | exact-arithmetic replay of weak Wolfe line-search failures on lv06 and lv19 | supplement S3.4 |
 | `results/matlab/diag_sp/` | plain and accurate decrease test on one sp case; 50-digit accuracy check | supplement S3.2-S3.3 |
+| `results/python_archive/` | lv19 problems 13 and 14 (excluded, f unbounded below) in two earlier runs of the Python implementation: `final` (iteration limit 1000) and `final3` (settings of Section 8); only the 30 rows of these two problems of each run, with its protocol | supplement S11 |
 
 Each benchmark folder holds `raw_runs.csv` (one row per pair), `protocol.txt` (settings, software, hardware, the
 resolutions of ambiguities in the source papers), `config_snapshot.json`, `tables/` and `profiles/`.
