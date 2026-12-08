@@ -13,7 +13,8 @@ The repository contains
 * `code/`: the Python reference implementation of the same solvers and problems. It defines the test cases and
   writes the problem data and settings that the MATLAB benchmark reads, and the reference values ("fixtures") against
   which the MATLAB implementation is checked;
-* `results/matlab/`: the result files of the runs reported in the paper.
+* `results/`: the result files of the runs reported in the paper (`results/matlab/`) and the rows of two earlier runs of the
+  Python implementation on the two excluded lv19 problems (`results/python_archive/`).
 
 Archived version (1.0.0): https://doi.org/10.5281/zenodo.24674573 (Zenodo).
 
@@ -21,10 +22,11 @@ Archived version (1.0.0): https://doi.org/10.5281/zenodo.24674573 (Zenodo).
 
 | folder | content | paper |
 |---|---|---|
-| `results/matlab/final4/` | main benchmark: 108 cases, 28 solvers, 2349 (case, solver) pairs | Section 8, Tables 1-2, Figures 1-3; supplement S1, S2, S4-S8 |
+| `results/matlab/final4/` | main benchmark: 108 cases, 28 solvers, 2349 (case, solver) pairs | Section 8, Tables 2-3, Figures 1-3; supplement S1, S2, S3.1, S4, S6, S8, S9 |
 | `results/matlab/sens/` | sensitivity grid of SHM-FR-W over (gamma, eta, mu0) | Section 8.4; supplement S7 |
 | `results/matlab/diag_ls/` | exact-arithmetic replay of weak Wolfe line-search failures on lv06 and lv19 | supplement S3.4 |
 | `results/matlab/diag_sp/` | plain and accurate decrease test on one sp case; 50-digit accuracy check | supplement S3.2-S3.3 |
+| `results/matlab/bwsens/` | BW-VS with other values of its parameter and, on cz, with a matched tested level: 393 runs, including a control run with the settings of BW-VS in `final4` | Section 8.4; supplement S10 |
 | `results/python_archive/` | lv19 problems 13 and 14 (excluded, f unbounded below) in two earlier runs of the Python implementation: `final` (iteration limit 1000) and `final3` (settings of Section 8); only the 30 rows of these two problems of each run, with its protocol | supplement S11 |
 
 Each benchmark folder holds `raw_runs.csv` (one row per pair), `protocol.txt` (settings, software, hardware, the
@@ -34,11 +36,14 @@ The tables of the paper are generated from these files by
 ```
 cd code
 python tools/make_sec8_tables_final4.py ../results/matlab/final4 ../results/matlab/sens <output folder>
+python tools/ref_robustness_final4.py ../results/matlab/final4 <output folder>
+python tools/make_bwsens_table.py ../results/matlab/final4 ../results/matlab/bwsens <output folder>
+python tools/make_lvexcl_table.py <output folder> "run 1=../results/python_archive/final" "run 2=../results/python_archive/final3"
 ```
 
 The main runs used MATLAB R2025b on 64-bit Windows, an Intel Core Ultra 9 275HX (24 cores) and 64 GB of memory,
-with 22 worker processes of one computational thread each. The diagnostics in `diag_ls` and `diag_sp` used MATLAB
-R2026b. Runs that end near the rounding level can depend on the MATLAB release (supplement S3.3).
+with 22 worker processes of one computational thread each. The diagnostics in `diag_ls` and `diag_sp` and the runs in
+`bwsens` used MATLAB R2026b; the control run in `bwsens` reproduces BW-VS of `final4`. Runs that end near the rounding level can depend on the MATLAB release (supplement S3.3).
 
 ## Requirements
 

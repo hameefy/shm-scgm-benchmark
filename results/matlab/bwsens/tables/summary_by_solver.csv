@@ -1,0 +1,12 @@
+family,solver,cases,solved,failed_stopping_rule,failed_gap_only,max_iterations,max_function_evaluations,line_search_failure,numerical_error,stalled,invalid_initial_point,implementation_error,median_iterations_common,median_nf_common,median_ng_common,median_nfg_common,median_time_wall_common,common_cases,common_set,descent_fallbacks,a0_clipped,restart_pct,ls_trials_per_iteration,exit_event,exit_current,timing_inconsistent,wins_iterations,wins_nf,wins_nfg,wins_time_wall
+cz,BW-VS-k10000,47,0,47,0,47,0,0,0,0,0,0,,,,,,0,BW-VS-k10000+BW-VS-k2500+BW-VS-k5000+BW-VS-k20000+BW-VS-match-k2500+BW-VS-match-k5000+BW-VS-match-k10000,0,0,0,0,0,0,0,0,0,0,0
+cz,BW-VS-k2500,47,0,47,0,47,0,0,0,0,0,0,,,,,,0,BW-VS-k10000+BW-VS-k2500+BW-VS-k5000+BW-VS-k20000+BW-VS-match-k2500+BW-VS-match-k5000+BW-VS-match-k10000,0,0,0,0,0,0,0,0,0,0,0
+cz,BW-VS-k5000,47,0,47,0,47,0,0,0,0,0,0,,,,,,0,BW-VS-k10000+BW-VS-k2500+BW-VS-k5000+BW-VS-k20000+BW-VS-match-k2500+BW-VS-match-k5000+BW-VS-match-k10000,0,0,0,0,0,0,0,0,0,0,0
+cz,BW-VS-k20000,47,0,47,0,47,0,0,0,0,0,0,,,,,,0,BW-VS-k10000+BW-VS-k2500+BW-VS-k5000+BW-VS-k20000+BW-VS-match-k2500+BW-VS-match-k5000+BW-VS-match-k10000,0,0,0,0,0,0,0,0,0,0,0
+cz,BW-VS-match-k2500,47,0,47,0,47,0,0,0,0,0,0,,,,,,0,BW-VS-k10000+BW-VS-k2500+BW-VS-k5000+BW-VS-k20000+BW-VS-match-k2500+BW-VS-match-k5000+BW-VS-match-k10000,0,0,0,0,0,0,0,0,0,0,0
+cz,BW-VS-match-k5000,47,0,47,0,47,0,0,0,0,0,0,,,,,,0,BW-VS-k10000+BW-VS-k2500+BW-VS-k5000+BW-VS-k20000+BW-VS-match-k2500+BW-VS-match-k5000+BW-VS-match-k10000,0,0,0,0,0,0,0,0,0,0,0
+cz,BW-VS-match-k10000,47,0,47,0,47,0,0,0,0,0,0,,,,,,0,BW-VS-k10000+BW-VS-k2500+BW-VS-k5000+BW-VS-k20000+BW-VS-match-k2500+BW-VS-match-k5000+BW-VS-match-k10000,0,0,0,0,0,0,0,0,0,0,0
+sp,BW-VS-k10000,16,0,16,0,16,0,0,0,0,0,0,,,,,,0,BW-VS-k10000+BW-VS-k2500+BW-VS-k5000+BW-VS-k20000,0,0,0,0,0,0,0,0,0,0,0
+sp,BW-VS-k2500,16,0,16,0,16,0,0,0,0,0,0,,,,,,0,BW-VS-k10000+BW-VS-k2500+BW-VS-k5000+BW-VS-k20000,0,0,0,0,0,0,0,0,0,0,0
+sp,BW-VS-k5000,16,0,16,0,16,0,0,0,0,0,0,,,,,,0,BW-VS-k10000+BW-VS-k2500+BW-VS-k5000+BW-VS-k20000,0,0,0,0,0,0,0,0,0,0,0
+sp,BW-VS-k20000,16,0,16,0,16,0,0,0,0,0,0,,,,,,0,BW-VS-k10000+BW-VS-k2500+BW-VS-k5000+BW-VS-k20000,0,0,0,0,0,0,0,0,0,0,0
