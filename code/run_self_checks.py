@@ -192,7 +192,7 @@ def _():
     assert br == "restart"
 
 
-@check("Lemma 3.1 on random inputs: sufficient descent and bound for all four conjugate parameters")
+@check("Lemma 4.1 on random inputs: sufficient descent and bound for all four conjugate parameters")
 def _():
     rng = np.random.default_rng(5)
     rho, nu, r = 50.0, 0.05, 0.4
@@ -203,13 +203,13 @@ def _():
             d, br = S.hm_direction(False, g, gp, dp, y, kind, rho, nu, r)
             gn = np.linalg.norm(g)
             assert g @ d <= -(1 - nu) * gn ** 2 * (1 - 1e-12)
-            assert np.linalg.norm(d) <= (1 + 2 * rho) * gn * (1 + 1e-12)          # kappa_d = 1 + 2 rho
+            assert np.linalg.norm(d) <= (1 + rho) * gn * (1 + 1e-12)              # kappa_d = 1 + rho
             if br == "restart":
                 assert np.linalg.norm(d) <= gn * (1 + 1e-12)                         # restart branch: ||d|| <= ||g||
             for align, restart in ((False, "proj"), (True, "sd")):                   # ablations keep Lemma 4.1
                 d2, _ = S.hm_direction(False, g, gp, dp, y, kind, rho, nu, r, align, restart)
                 assert g @ d2 <= -(1 - nu) * gn ** 2 * (1 - 1e-12)
-                assert np.linalg.norm(d2) <= (1 + 2 * rho) * gn * (1 + 1e-12)
+                assert np.linalg.norm(d2) <= (1 + rho) * gn * (1 + 1e-12)
 
 
 # ------------------------------------------------------------------------------------ oracle, line search
